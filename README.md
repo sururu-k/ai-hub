@@ -1,7 +1,5 @@
 # ai-hub
 
-実装は [sururu-k/ai-hub-design](https://github.com/sururu-k/ai-hub-design) の `hub/` に移管しました(モノレポ)。
+[sururu-k/ai-hub-design](https://github.com/sururu-k/ai-hub-design) に統合しました(モノレポ)。
 
-- 設計書 + 要件定義: `README.md`
-- 実装: `hub/`(Hub API Server + 薄いクライアント)
-- 構成: `deploy/`、動作スクショ: `docs/screenshots/`
+- 設計書: `README.md`(2026-12-21 にゼロから再設計。旧版は git 履歴)
